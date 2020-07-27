@@ -21,6 +21,7 @@ if genome has not been indexed then add the "--do-indexing " option to the comma
 * Per Base N Content: Gives an insight of the undetermined bases for a given experiment. Hopefully around 0% of N
 
 **Check RNAdiff report**
+***
 * Table 1 : Check file IDs and labels
 * Table 3 to X : Summary of the count tables
 * Figure 1 : Check if mapped reads are similar or not
@@ -34,6 +35,14 @@ if genome has not been indexed then add the "--do-indexing " option to the comma
 * Figure 9 : Highest histogram bar should be around 0
 * Figure 10 and 11 : MAplot and volcano plot showing diffrentialy expressed genes. The 0 axis cut the graph in two parts : Up regulated and down regulated
 
+**Results**
 ***
+* Create a folder "report"
+* Copy in this folder : 
+the pdf report from Deseq2
+the tables end figures folder fron Deseq
+the multiqc html report
+Any other asked files
+*Zip the report folder. Do not tar as some people have som trouble with this type of extension
 
 4. Produce .rst file
