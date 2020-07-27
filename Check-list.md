@@ -32,6 +32,7 @@ if genome has not been indexed then add the "--do-indexing " option to the comma
 * Figure 7 : Check if Boxplot comparison that illustrate normalisation is OK, They should be aligned after normalisation according to the median.
 * Figure 8 : 
 * Figure 9 : Highest histogram bar should be around 0
+* Figure 10 and 11 : MAplot and volcano plot showing diffrentialy expressed genes. The 0 axis cut the graph in two parts : Up regulated and down regulated
 
 ***
 
