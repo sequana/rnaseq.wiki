@@ -21,17 +21,17 @@ if genome has not been indexed then add the "--do-indexing " option to the comma
 * Per Base N Content: Gives an insight of the undetermined bases for a given experiment. Hopefully around 0% of N
 
 **Check RNAdiff report**
-*Table 1 : Check file IDs and labels
-*Table 3 to X : Summary of the count tables
-*Figure 1 : Check if mapped reads are similar or not
-*Figure 2 : Check percentage of null counts (the dotted line) that will be set to NA (log fold change and p-value) in the result table
-*Figure 3 : Check the denity of raw counts. They must follow the same pattern
-*Figure 4 : Check the percentage of reads associated with the gene with the higher count. It should/could be the same in all replicate for one condition. Gives an insight if the highest count gene for each condition.
-*Figure 5 : The sample with similar conditions should/could cluster together
-*Figure 6 : First 2 component of the PCA : PC1 = X percentage of the variance. Usually what is expected is PC1 80% PC2 20% for a clear differential expression
-*Figure 7 : Check if Boxplot comparison that illustrate normalisation is OK, They should be aligned after normalisation according to the median.
-*Figure 8 : 
-*Figure 9 : Highest histogram bar should be around 0
+* Table 1 : Check file IDs and labels
+* Table 3 to X : Summary of the count tables
+* Figure 1 : Check if mapped reads are similar or not
+* Figure 2 : Check percentage of null counts (the dotted line) that will be set to NA (log fold change and p-value) in the result table
+* Figure 3 : Check the denity of raw counts. They must follow the same pattern
+* Figure 4 : Check the percentage of reads associated with the gene with the higher count. It should/could be the same in all replicate for one condition. Gives an insight if the highest count gene for each condition.
+* Figure 5 : The sample with similar conditions should/could cluster together
+* Figure 6 : First 2 component of the PCA : PC1 = X percentage of the variance. Usually what is expected is PC1 80% PC2 20% for a clear differential expression
+* Figure 7 : Check if Boxplot comparison that illustrate normalisation is OK, They should be aligned after normalisation according to the median.
+* Figure 8 : 
+* Figure 9 : Highest histogram bar should be around 0
 
 ***
 
