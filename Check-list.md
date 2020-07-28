@@ -1,19 +1,13 @@
-1. Genome
-Check in the folder /pasteur/projets/specific/Biomics/resources/genomes/ if the reference genome has already been indexed
+Once the pipeline has ended successfully, please check the multiqc_repot.html file to see if there is any problem.
 
-2. Run sequana RNAseq pipeline
-if genome has not been indexed then add the "--do-indexing " option to the command line to do it
-
-3. Once pipeline has ended successfully
-
-**Check multiqc_repot.html to see if there is any problem**
 ***
 
+Here is non exhaustive list of sanity checks
 
 * General statistics : percentage of aligned reads according to sample name
 * FeatureCounts : Assigned vs Unassigned
 * Alignment scores : According to mapper provided data Mapped vs Unmapped
-* Bowtie 1 : rRNA mapped data should be low less than 3 % ???
+* Bowtie 1 : rRNA mapped data should be low less than 10-20 % ???
 * Cutadapt : Trimmed sequence length should be less than 30pb
 * FastQC : Reads quality
 * Sequence Quality Histograms : Curve has to be flat
