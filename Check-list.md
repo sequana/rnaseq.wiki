@@ -1,4 +1,4 @@
-Once the pipeline has ended successfully, please check the multiqc_repot.html file to see if there is any problem.
+Once the pipeline has ended successfully, please check the multiqc_report.html file to see if there is any problem.
 
 ***
 
@@ -31,12 +31,10 @@ Here is non exhaustive list of sanity checks
 
 **Results**
 ***
-* Create a folder "report"
+* Create a folder to report results
 * Copy in this folder : 
 the pdf report from Deseq2
-the tables end figures folder fron Deseq
+the tables end figures folder fron Deseq2
 the multiqc html report
 Any other asked files
-*Zip the report folder. Do not tar as some people have som trouble with this type of extension
 
-4. Produce .rst file
