@@ -18,7 +18,4 @@ Before starting you need to decide on ...
 * Experience conditions to tune the batch parameter in DeSeq R script
 * The target file via a google form for example
 
-3. Go term analysis
-
-* will use sequana.enrichment module
 
