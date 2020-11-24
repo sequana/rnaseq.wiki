@@ -20,7 +20,7 @@ The only different with the previous command is to set the aligner to star.
 
 If a GFF has no rRNA and the rRNA are present in a different fasta file, you can set the --rRNA-feature to nothing ("") and later on, you can edit the config file to indicate where the dedicated fasta file can be found. 
 
-    sequana_rnaseq --input-directory data_nextseq_0415_400000_reads --genome-directory hg38 --rnadiff-mode one_factor --aligner  star --force --rRNA-feature ""
+    sequana_rnaseq --input-directory data/ --genome-directory hg38 --rnadiff-mode one_factor --aligner  star --force --rRNA-feature ""
 
 
 
