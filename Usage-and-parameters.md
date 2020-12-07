@@ -10,7 +10,7 @@ All other options have default values.
 
 * strandness is guessed but you can force the pipeline to use your choice.
 
-You may need to edit the config file to set parameters of featurecounts so as to decide on counting reads on econ or genes. 
+You may need to edit the config file to set parameters of featurecounts so as to decide on counting reads on exon or genes. 
 
 Note that we check whether the reference genome has already been indexed. If not, run the sequana_rnaseq pipeline using "--do-indexing " option.
 
