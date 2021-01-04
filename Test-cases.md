@@ -15,3 +15,5 @@ You will need to build your own GFF file using sequana.gff3 module
     from sequana.gff3 import GFF3
     g = GFF3(YOURFILE)
     g.save_gff_filtered(features=['gene', 'mRNA'])
+
+
