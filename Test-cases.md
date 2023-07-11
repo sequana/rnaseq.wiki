@@ -17,3 +17,15 @@ You will need to build your own GFF file using sequana.gff3 module
     g.save_gff_filtered(features=['gene', 'mRNA'])
 
 
+## Some cells are empty in the CSV files. Why ?
+
+Outliers are defined by the Cook's distance, large values indicate an outlier count.
+
+Note on p-values set to NA: some values in the results table can be set to NA for one of the following reasons:
+
+- If within a row, all samples have zero counts, the baseMean column will be zero, and the log2 fold change estimates, p value and adjusted p value will all be set to NA.
+- If a row contains a sample with an extreme count outlier then the p value and adjusted p value will be set to NA. These outlier counts are detected by Cook’s distance. 
+- If a row is filtered by automatic independent filtering, for having a low mean normalized count, then only the adjusted p value will be set to NA. 
+
+
+
