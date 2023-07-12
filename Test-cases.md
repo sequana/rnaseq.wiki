@@ -27,5 +27,5 @@ Note on p-values set to NA: some values in the results table can be set to NA fo
 - If a row contains a sample with an extreme count outlier then the p value and adjusted p value will be set to NA. These outlier counts are detected by Cook’s distance. 
 - If a row is filtered by automatic independent filtering, for having a low mean normalized count, then only the adjusted p value will be set to NA. 
 
-
+Outlier detected by the cook's distance is based on a percentile-based threshold: You can choose a threshold based on a certain percentile of the cook's distance distribution, however, by default in sequana/rnadiff we let DeSeq2 decide and it seems to be based on the 95th percentile meaning that all genes with cook value above the 95th have their pvalue/padj set to NA
 
